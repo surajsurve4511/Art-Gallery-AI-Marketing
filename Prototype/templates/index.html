@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Instagram Post Input</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>Add Custom Post</h1>
+    <form method="post">
+        <label for="description">Description:</label>
+        <textarea name="description" required></textarea><br>
+        <label for="image_path">Image Path:</label>
+        <input type="text" name="image_path"><br>
+        <label for="audio_path">Audio Path:</label>
+        <input type="text" name="audio_path"><br>
+        <button type="submit">Add Post</button>
+    </form>
+</body>
+</html>
